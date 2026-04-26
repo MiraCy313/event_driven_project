@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.pytestdeps/
+.wheels/
+.tmp/
+.env
+note.md
+pytest-cache-files-*/
+data/db/*.json
+data/db/*.index
+tests/tmp/
